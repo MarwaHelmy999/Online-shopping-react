@@ -1,0 +1,44 @@
+footer{
+    background-color: #0f3460;
+    color: #d3d3d3bb;
+    padding: 60px 0;
+}
+.footer-row{
+    justify-content: center;
+}
+footer.box{
+    padding: 0 20px;
+}
+footer .logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    color: white;
+}
+.logo .icon{
+    font-size: 35px;
+
+}
+footer h1{
+    margin: 0;
+    font-size: 25px;
+    font-weight: 800;
+    width: max-content;
+}
+.box h2{
+    font-size: 20px;
+    color: white;
+    margin-bottom: 20px ;
+}
+.box ul{
+    list-style: none;
+    padding: 0;
+}
+.box ul li{
+    margin-bottom: 10px;
+}
+.box p{
+    line-height: 1.6;
+}

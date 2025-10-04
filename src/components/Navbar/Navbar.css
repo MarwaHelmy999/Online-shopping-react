@@ -1,0 +1,124 @@
+.navbar{
+    position: relative !important;
+    background-color: white;
+}
+.navbar::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #0f3460;
+}
+.navbar.fixed{
+    position: fixed !important;
+    width: 100vw;
+    left: 0;
+    top: 0;
+}
+.navbar-container{
+    display: flex;
+    justify-content: space-between !important;
+}
+.navbar-toggler{
+    display: block !important;
+}
+.navbar-brand{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.navbar-brand ion-icon{
+    color: #0f3460;
+    font-size: 25px;
+}
+.title{
+    font-weight: 900 ;
+    font-size: 25px;
+    letter-spacing: 1px;
+    margin: 0;
+    color: black;
+}
+.nav-item{
+    gap: 10px;
+}
+.navbar-link {
+  display: flex !important;
+  text-decoration: none;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px !important;
+  padding: 0.8rem 0.5rem 0.2rem !important;
+}
+.nav-link-label{
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
+.cart{
+    z-index: 3;
+    position: relative !important;
+    color: black;
+    font-size: 18px;
+}
+.cart::before{
+    content: "0";
+    position: absolute;
+    right: -5px;
+    top: -10px;
+    background-color: #0f3460;
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    color: white;
+    font-size: 11px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    z-index: 5;
+
+}
+.burger{
+    color: black;
+}
+.navbar-toggler{
+    display: none !important;
+    margin-left: 12px;
+}
+.navbar-toggler .burger{
+    display: none;
+}
+.navbar-nav .nav-item{
+    position: relative;
+    padding-bottom: 3px !important;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end !important;
+    gap: 10px;
+    z-index: 1;
+    margin: 0 1rem;
+}
+.media-cart{
+    display:none ;
+}
+@media (max-width:767px) {
+    .expanded-cart{
+        display: none !important;
+    }
+    .media-cart{
+        display: flex;
+        align-items: flex-end;
+        gap: 5px;
+    }
+    .navbar-toggler{
+    display: flex !important;
+    }
+    .navbar-toggler .burger{
+    display: flex;
+    }
+}
